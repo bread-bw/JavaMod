@@ -1,0 +1,23 @@
+# the mod name as displayed in-game
+displayName: "test01"
+
+# the internal name of your mod
+name: "example.blocks"
+
+# your name
+author: "Bread"
+
+# the fully qualified main class of the mod
+main: "example.blocks"
+
+# the mod description as seen in the mod dialog
+description: "Java"
+
+# the mod version
+version: "1.0 WIP"
+
+# the minimum game build required to run this mod
+minGameVersion: 146
+
+# this is a java mod
+java: true
