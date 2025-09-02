@@ -20,14 +20,14 @@ public class blocks extends Mod {
             requirements(Category.turret, with(Items.copper, 115, Items.graphite, 90, Items.titanium, 60));
 
             ammo(
-                    Items.copper, new BasicBulletType(2.5f, 16) {{
+                    Items.copper, new BasicBulletType(2.0f, 16) {{
                         width = 8f;
                         height = 10f;
                         lifetime = 60f;
-                        ammoMultiplier = 2;
+                        ammoMultiplier = 4;
                         hitEffect = despawnEffect = Fx.hitBulletColor;
                     }},
-                    Items.surgeAlloy, new BasicBulletType(3.5f, 40) {{
+                    Items.surgeAlloy, new BasicBulletType(3.5f, 35) {{
                         width = 9f;
                         height = 12f;
                         ammoMultiplier = 4;
@@ -37,25 +37,37 @@ public class blocks extends Mod {
                         reloadMultiplier = 0.8f;
                         status = StatusEffects.shocked;
                         lightning = 2;
-                        lightningDamage = 10;
-                        lightningLength = 7;
+                        lightningDamage = 5;
+                        lightningLength = 4;
                     }},
                     Items.silicon, new BasicBulletType(3f, 24, "bullet"){{
                         width = 8f;
                         height = 10f;
                         homingPower = 0.2f;
                         reloadMultiplier = 1.5f;
-                        ammoMultiplier = 5;
+                        ammoMultiplier = 3;
                         lifetime = 60f;
 
                         trailLength = 5;
                         trailWidth = 1.5f;
                         hitEffect = despawnEffect = Fx.hitBulletColor;
+                    }},
+                    Items.blastCompound, new BasicBulletType(2.5f, 75, "bullet"){{
+                        width = 12f;
+                        height = 12f;
+                        ammoMultiplier = 3;
+                        splashDamage = 80;
+                        splashDamageRadius = 23.6f;
+                        lifetime = 60f;
+                        reloadMultiplier = 0.7f;
+                        trailLength = 9;
+                        trailWidth = 2f;
+                        hitEffect = despawnEffect = Fx.hitBulletColor;
                     }}
             );
 
             size = 2;
-            range = 190f;
+            range = 120f;
             reload = 60f;
             consumeAmmoOnce = false;
             ammoEjectBack = 3f;
